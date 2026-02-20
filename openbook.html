@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FinTechX</title>
+  <link rel="stylesheet" href="openbook.css">
+</head>
+<body>
+
+<nav>
+  <h2>FinTechX</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#calculator">EMI</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button id="modeToggle">🌙</button>
+</nav>
+
+<section id="home" class="hero">
+  <h1>Smart Digital Banking</h1>
+  <p>Send, Save & Invest your money instantly</p>
+  <button onclick="scrollToSection('features')">Explore</button>
+</section>
+
+<section id="features">
+  <h2>Our Features</h2>
+  <div class="cards">
+    <div class="card">💸 Instant Payments</div>
+    <div class="card">📊 Investment Plans</div>
+    <div class="card">🔐 Secure Banking</div>
+  </div>
+</section>
+
+<section id="crypto">
+  <h2>Live Crypto Prices</h2>
+  <button onclick="getCrypto()">Get Bitcoin Price</button>
+  <h3 id="cryptoPrice"></h3>
+</section>
+
+<section id="calculator">
+  <h2>EMI Calculator</h2>
+  <input type="number" id="amount" placeholder="Loan Amount">
+  <input type="number" id="rate" placeholder="Interest Rate">
+  <input type="number" id="time" placeholder="Time (years)">
+  <button onclick="calculateEMI()">Calculate</button>
+  <h3 id="emiResult"></h3>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="msg" placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<script src="openbook.js"></script>
+</body>
+</html>

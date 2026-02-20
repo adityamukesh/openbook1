@@ -1,0 +1,58 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  transition: 0.3s;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #0a2540;
+  color: white;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right,#00c6ff,#0072ff);
+  color: white;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: #f4f4f4;
+  border-radius: 10px;
+}
+
+section {
+  padding: 50px;
+  text-align: center;
+}
+
+input, textarea, button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
